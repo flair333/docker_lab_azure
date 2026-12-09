@@ -16,7 +16,7 @@ def home():
         </head>
 
         <body>
-            <h1>Welcome</h1>
+            <h1>cs section A</h1>
 
             <h2>Cloud Computing Practical</h2>
 

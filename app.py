@@ -16,7 +16,7 @@ def home():
         </head>
 
         <body>
-            <h1>Welcome to Flask Docker Lab!</h1>
+            <h1>Welcome</h1>
 
             <h2>Cloud Computing Practical</h2>
 

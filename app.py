@@ -39,11 +39,10 @@ def home():
 def about():
 
     return """
-    <h1>About This Application</h1>
+    <h1>About DockerHub lab</h1>
 
     <p>
-        This is a Flask application developed
-        for the Docker and Cloud Deployment Lab.
+        Test test test
     </p>
     """
 

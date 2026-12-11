@@ -16,7 +16,7 @@ def home():
         </head>
 
         <body>
-            <h1>Ashir and Maryam are busy and discussing docker class</h1>
+            <h1>Ashir thanks for your best cup of tea</h1>
 
             <h2>Cloud Computing Practical</h2>
 

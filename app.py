@@ -16,7 +16,7 @@ def home():
         </head>
 
         <body>
-            <h1>Blacknight no light</h1>
+            <h1>Friday 3rd class</h1>
 
             <h2>Cloud Computing Practical</h2>
 
